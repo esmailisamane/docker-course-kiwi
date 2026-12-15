@@ -8,7 +8,7 @@ in production – and how to do the same with Podman. One example app, **KiwiNot
 
 | # | Episode | Folder |
 |---|---|---|
-| 1 | Install Docker on Windows + first container | coming soon |
+| 1 | Install Docker on Windows + first container | [episode-01-install](episode-01-install/) |
 | 2 | Images and containers | coming soon |
 | 3 | Dockerfile | coming soon |
 | 4 | Volumes | coming soon |
